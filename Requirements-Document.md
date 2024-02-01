@@ -24,6 +24,21 @@ The work will be divided into three sprints, between 22nd January and 17th May 2
 
 In the second sprint, the team shall provide a working Proof of Concept, application design documentation, a test plan, and a supporting presentation to the project sponsor and course tutor. Lastly, in the third sprint, the team will conclude development and deploy the software. They will have a stand-up meeting once a week where the team will discuss project progress and any blockers.
 
+# 2 General Description
+
+## 2.1 Function and purpose
+
+The system must be able to display the differences between ClickHouseDB’s column-orientated format and a traditional database’s row-orientated format using a line plot. In addition, the application could also display this information through geo-heatmaps or data analyses using Snowflake and Data Dog.
+
+## 2.2 Environment
+
+The application will be written using Python within a virtual environment. It will primarily be developed on Windows and Apple iOS operating systems, and will be used by the engineers and customers of Rockstone Data. It must be hosted using Docker Compose containers during development, however may later be deployed using Amazon Web Services EC2.
+
+## 2.3 Relation to other systems
+
+The application will provide and receive data from ClickHouseDB and Postgres. The two databases shall be hosted by separate Docker containers. 
+
+
 
 # Record of Changes
 
