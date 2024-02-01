@@ -193,7 +193,7 @@ Comments that contradict the code are worse than no comments. Always make a prio
 ```
 
 #### Example Python File
-Overall python file would look like this below example:
+Overall what a python file could look like this below:
 
 ```
 # FileName:      main.py
