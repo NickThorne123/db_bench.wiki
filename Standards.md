@@ -38,6 +38,7 @@ When using source control, it's easy for programmers to break the build when wri
 If something shows up during the daily build, programmers can check the code that got added or modified to figure out what broke it. Then, fixing the code becomes the responsibility of the person who added that change. This system ensures that errors are noted and fixed as soon as possible and that each programmer can navigate the build.
 
 #### 4. Do you have a bug database?
+
 It's impossible to remember every bug in the code -- especially when there can be so many. For instance, if you click a link and realize it's dead, that action may be automatically saved into a bug database. Since bugs can be reported in a variety of ways, it's important to collect all reported bugs into one database because, if not, they may get forgotten and never fixed.
 
 Additionally, bug databases can work as knowledge bases for programmers. You can use the bug database to see if a similar problem has been reported and if there are steps on how to fix the issue.
@@ -74,7 +75,7 @@ The best companies provide their employees with the best tools. Without them, yo
 
 #### 10. Do you have testers?
 
-It's vital that your software team has testers -- about one per every two or three programmers. Without testers, you may be sending out defective products or wasting money by having programmers -- paid about $100 per hour -- test products that could be tested by people who are paid $30 an hour. Additionally, testers help refocus your programmers', so they can spend more time coding and troubleshooting.
+It's vital that your software team has testers -- about one per every two or three programmers. Without testers, you may be sending out defective products or wasting money by having programmers. Additionally, testers help refocus your programmers', so they can spend more time coding and troubleshooting.
 
 #### 11. Do new candidates write code during their interview?
 
