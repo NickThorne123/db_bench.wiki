@@ -38,6 +38,91 @@ The application will be written using Python within a virtual environment. It wi
 
 The application will provide and receive data from ClickHouseDB and Postgres. The two databases shall be hosted by separate Docker containers. 
 
+## 2.4 General Constraints
+
+The Project Initiation Document must be produced and submitted by Friday 10th May 2024.
+
+The software artefact must be completed and submitted by Friday 17th May 2024.
+
+While not a heavy constraint, we were recommended not to use PyCharm for development as it may be harder to debug any potential issues.
+
+# 3 Specific Requirements
+
+Priority:
+	1 - High
+	2 - Medium
+	3 - Low
+
+## 3.1	Functional requirements
+
+### 3.1.1 User interface requirements
+
+* 1 - The application shall be a one-page Dashboard web application.
+* 1 - The user interface shall display a line plot of a scalar value over time.
+* 1 - The user interface shall display a line plot of a start / end datetime picker.
+* 1 - The user interface shall display a line plot of a database source picker.
+* 1 - The user interface shall have a ‘Submit’ button which fetches the data for the line plot.
+* 1 - The user interface shall have a ‘Downsampling On/Off’ toggle.
+* 1 - The user interface shall have a ‘Downsampling’ text entry form.
+
+* 3 - The user interface may have a multidimensional class of data displayed as a geo-heatmap or spectrograph or surface plot.
+* 3 - The graphs may have additional animations or orientation controls.
+* 3 - The multidimensional data may be shown below the line chart.
+* 3 - The user interface may compare costs using Snowflake or Data Dog.
+* 3 - The application may benchmark writing data to large tables.
+* 3 - The application may benchmark the MongoDB time-series collections.
+
+## 3.2	Interface requirements
+
+### 3.2.1 Database requirements
+
+* 1 - The database source shall use either Postgres, Postgres with TimescaleDB or ClickHouseDB.
+
+### 3.2.2 Other interface requirements
+
+* 1 - The team shall use the ‘Issues’ page on GitHub for logging tasks and communication.
+* 1 - The application shall be developed using Visual Studio Code.
+
+## 3.3 Operational requirements
+
+### 3.3.1 Docker requirements
+
+* 1 - For local development, the databases shall be run inside Docker containers.
+* 1 - There shall be one Docker container for Postgres.
+* 1 - There shall be two Docker containers for ClickHouseDB, and they shall be named ‘chc’ and ‘chs’ respectively.
+* 1 - Docker Compose shall be used in deployment for starting and stopping the database Docker containers.
+* 2 - There may be a Docker container for Postgres and TimescaleDB.
+
+## 3.4 Resource requirements
+
+* 1 - The application shall be deployed using a Python ‘venv’.
+* 1 - The application’s packages shall be installed using Python ‘pip’.
+
+* 3 - The application may be deployed using AWS EC2 or DigitalOcean.
+
+## 3.5 Documentation requirements
+
+* 2 - The team may use the ‘Wiki’ page on GitHub for system documentation.
+
+## 3.6 Security requirements 
+
+None at present.
+
+## 3.7 Testing requirements 
+
+* 1 - Test data shall contain visible results on a 24 hour basis
+* 1 - Test data shall contain visible results on a 1 month basis
+* 1 - Test data shall contain visible results on a 1 year basis
+* 1 - Test data shall contain a once or second basis for 1 to 100 years
+
+# 4 References
+
+[1] Rockstone Data - https://www.rockstonedata.co.uk/about
+
+[2] ClickHouseDB - https://clickhouse.com/
+
+[3] TimescaleDB - https://www.timescale.com/
+
 
 
 # Record of Changes
