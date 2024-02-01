@@ -105,7 +105,7 @@ The coding conventions for this project will follow is the PEP 8 Conventions -Th
    * Last Modified - The date and time it was last modified on in a dd/mm/yy hh:mm:ss AM/PM format
    * Description - Brief description on what the file does
 
-An example can be seen below:
+   An example can be seen below:
 
 ```
    # FileName:      main.py
