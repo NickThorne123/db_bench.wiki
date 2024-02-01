@@ -97,6 +97,44 @@ The coding conventions for this project will follow is the PEP 8 Conventions -Th
 
 #### Code Layout
 
+1. File Header - File headers will be at the top of every file and include the following information: 
+   * FileName - Will be the name of the file
+   * FileType - Will be the type of file
+   * Created By - Who it was created by with the it being formatted as Surname, First Name
+   * Created On - The date and time it was created on in a dd/mm/yy hh:mm:ss AM/PM format
+   * Last Modified - The date and time it was last modified on in a dd/mm/yy hh:mm:ss AM/PM format
+   * Description - Brief description on what the file does
+
+An example can be seen below:
+
+```
+   # FileName:      main.py
+   # FileType:      Python File
+   # Created By:    Roberts, Kyle
+   # Created On:    01/02/2024 6:00:00 PM
+   # Last Modified: 01/02/2024 6:30:16 PM
+   # Description:   This is a file TODO
+```
+
+2. Imports - Imports will be put at the top of the file, putting a blank line between each group of imports. Imports should be grouped in the following order. Standard library imports, related third party imports, local application/library specific imports.An example of this can be seen below:
+
+```
+   import os
+   import warnings
+
+   from sklearn.decomposition import PCA
+   from sklearn.preprocessing import StandardScaler, MinMaxScaler
+   from sklearn.cluster import KMeans
+
+   from local_module import local_class
+   from local_package import local_function
+```
+
+
+3. Indentation - 
+
+
+
 #### Naming Conventions 
 
 #### Comments 
@@ -106,9 +144,7 @@ Comments that contradict the code are worse than no comments. Always make a prio
 1. Docstrings - Docstrings or triple-quoted string literals will be used to provide descriptions of classes, functions(Methods) and constructors. These should be a brief description of what each method does. These can be a single line or a multi-line and should begin with a capital letter and end in a period. Examples can be seen below:
 
 ```
-    """
-    Description of method here.
-    """
+    """ Description of method here. """
     def method():
         print("Hello there")
 ```
@@ -145,6 +181,44 @@ Comments that contradict the code are worse than no comments. Always make a prio
    # Created On:    01/02/2024 6:00:00 PM
    # Last Modified: 01/02/2024 6:30:16 PM
    # Description:   This file in the main python file
+```
+
+#### Example Python File
+Overall python file would look like this below example:
+
+```
+# FileName:      main.py
+# FileType:      Python File
+# Created By:    Roberts, Kyle
+# Created On:    01/02/2024 6:00:00 PM
+# Last Modified: 01/02/2024 6:30:16 PM
+# Description:   This is a file TODO
+
+import os
+import warnings
+
+from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler, MinMaxScaler
+from sklearn.cluster import KMeans
+import matplotlib.pyplot as plt
+
+from local_module import local_class
+from local_package import local_function
+
+""" Plots a line graph for the user """
+def plot_a_line_graph():
+    dataset = pd.read_csv("somecsv.csv")
+
+    # gets x and y values specific columns
+    x = dataset.iloc[:, 0:260].values
+    y = dataset.iloc[:, 100].values 
+
+    xplot = []
+    for i in range(1, len(x)):
+        xplot.append(i)
+
+    plt.plot(xplot, y, color='green', linewidth=1, label='Actual Price')        # plotting the initial datapoints
+    plt.show()
 ```
 
 ### Documentation Standards
