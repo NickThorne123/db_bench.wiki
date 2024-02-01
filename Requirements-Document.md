@@ -49,9 +49,12 @@ While not a heavy constraint, we were recommended not to use PyCharm for develop
 # 3 Specific Requirements
 
 Priority:
-	1 - High
-	2 - Medium
-	3 - Low
+
+1 - High
+
+2 - Medium
+
+3 - Low
 
 ## 3.1	Functional requirements
 
