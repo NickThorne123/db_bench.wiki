@@ -2,7 +2,7 @@
 
 ### Branch Naming Conventions
 
-The GitHub development flow will be used to individuals can create a branch for issues they are working on. 
+The GitHub development flow will be used so individuals can create a branch for issues they are working on. 
 
 The branch will be named like the following example: `nt_123_short_desc` 
 
