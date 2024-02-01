@@ -1,5 +1,3 @@
-# Rockstone Interactive Dashboard
-
 System Requirements - Version 1.0
 
 # Abstract / Executive Summary
