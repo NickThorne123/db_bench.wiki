@@ -1,5 +1,3 @@
-# Standards of Work
-
 ### Branch Naming Conventions
 
 The GitHub development flow will be used so individuals can create a branch for issues they are working on. 
