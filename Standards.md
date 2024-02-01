@@ -86,6 +86,8 @@ Hallway usability testing is when you stop someone who walks by you in the hallw
 
 User interfaces are hard to assess when you're the one who has been staring at it for hours on end. It's important to get fresh eyes on your code to point out issues you may have overlooked. And, since hallway usability testing is both quick and free, you can continuously test your code until it's perfect.
 
+[More Info Here](https://blog.hubspot.com/service/joel-test)
+
 ### Coding Standards
 
 ### Documentation Standards
