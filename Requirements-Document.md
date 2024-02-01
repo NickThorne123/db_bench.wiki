@@ -1,8 +1,8 @@
-System Requirements - Version 1.0
+#### System Requirements - Version 1.0
 
 # Abstract / Executive Summary
 
-## Background
+### Background
 
 Rockstone Data is a software application development company founded in 2018 by Nick Thorne. [1]
 
@@ -10,13 +10,13 @@ The company has recently utilised a new column-orientated database called ClickH
 
 The project aim is to create an interactive demonstrator running on Rockstone Data’s website clearly demonstrating these benefits vs ‘traditional’ or row-orientated databases.
 
-# 1 Introduction
+# Introduction
 
-## 1.1 Purpose of the document
+### 1.1 Purpose of the document
 
 This document is a detailed list of requirements agreed upon by the stakeholders of the project and the apprentices of Southampton Solent University. It will thoroughly explain an overview of the project, the priority of its requirements, the scope of the project and the plan of work to complete each sprint.
 
-## 1.2 Scope of the software
+### 1.2 Scope of the software
 
 The system will be a Dashboard web application hosted on Docker containers, featuring a line plot depicting comparison data from ClickHouseDB. Our group will design, develop, test and deploy the software according to the requested requirements supplied by the project sponsor, Rockstone Data.
 
@@ -26,19 +26,19 @@ In the second sprint, the team shall provide a working Proof of Concept, applica
 
 # 2 General Description
 
-## 2.1 Function and purpose
+### 2.1 Function and purpose
 
 The system must be able to display the differences between ClickHouseDB’s column-orientated format and a traditional database’s row-orientated format using a line plot. In addition, the application could also display this information through geo-heatmaps or data analyses using Snowflake and Data Dog.
 
-## 2.2 Environment
+### 2.2 Environment
 
 The application will be written using Python within a virtual environment. It will primarily be developed on Windows and Apple iOS operating systems, and will be used by the engineers and customers of Rockstone Data. It must be hosted using Docker Compose containers during development, however may later be deployed using Amazon Web Services EC2.
 
-## 2.3 Relation to other systems
+### 2.3 Relation to other systems
 
 The application will provide and receive data from ClickHouseDB and Postgres. The two databases shall be hosted by separate Docker containers. 
 
-## 2.4 General Constraints
+### 2.4 General Constraints
 
 The Project Initiation Document must be produced and submitted by Friday 10th May 2024.
 
@@ -56,9 +56,9 @@ Priority:
 
 3 - Low
 
-## 3.1	Functional requirements
+# 3.1	Functional requirements
 
-### 3.1.1 User interface requirements
+## 3.1.1 User interface requirements
 
 * 1 - The application shall be a one-page Dashboard web application.
 * 1 - The user interface shall display a line plot of a scalar value over time.
@@ -125,8 +125,6 @@ None at present.
 [2] ClickHouseDB - https://clickhouse.com/
 
 [3] TimescaleDB - https://www.timescale.com/
-
-
 
 # Record of Changes
 
