@@ -11,6 +11,8 @@ Breaking this down,
 2. `123` will be the Issue Number 
 3. There will then be a one or two word description of the issue. 
 
+Projects will move from In-Progress to In-Review Upon pushing changes up to a Pull Request. Which will then run through CI/CD pipeline and be reviewed by another member of the group
+
 ### Joel Test
 
 The project will try and adhere to the 'Joel Test' of good software practice.
