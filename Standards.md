@@ -137,6 +137,15 @@ The coding conventions for this project will follow is the PEP 8 Conventions -Th
 
 #### Naming Conventions 
 
+| Type | Naming Convention | Examples |
+| :-- | :---------------: | :------: |
+| Functions | Use a lowercase word or words. Separate words by underscores to improve readability | function, my_function |
+| Variable |                   |          |
+| Class |                   |          |
+| Method |                   |          |
+|Constant |                   |          |
+| Module |                   |          |
+| Package |                   |          |
 #### Comments 
 
 Comments that contradict the code are worse than no comments. Always make a priority of keeping the comments up-to-date when the code changes. The first word should be capitalized, unless it is an identifier that begins with a lower case letter (never alter the case of identifiers!).A comment must be short and straightforward, and sensible adding value to your code. You should add comments to give code overviews and provide additional information that is not readily available in the code itself, containing only information that is relevant to reading and understanding the program.
