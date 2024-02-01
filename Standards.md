@@ -90,6 +90,6 @@ User interfaces are hard to assess when you're the one who has been staring at i
 
 [More Info Here](https://blog.hubspot.com/service/joel-test)
 
-### Coding Standards
+### Coding Conventions
 
 ### Documentation Standards
