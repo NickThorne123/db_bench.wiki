@@ -93,4 +93,58 @@ User interfaces are hard to assess when you're the one who has been staring at i
 
 ### Coding Conventions
 
+The coding conventions for this project will follow is the PEP 8 Conventions -This is documentation that provides guidelines and best practices on how to write Python code. This can be viewed here: [PEP 8 Documentation](https://peps.python.org/pep-0008/#introduction). However I will pull out the main features within this document.
+
+#### Code Layout
+
+#### Naming Conventions 
+
+#### Comments 
+
+Comments that contradict the code are worse than no comments. Always make a priority of keeping the comments up-to-date when the code changes. The first word should be capitalized, unless it is an identifier that begins with a lower case letter (never alter the case of identifiers!).A comment must be short and straightforward, and sensible adding value to your code. You should add comments to give code overviews and provide additional information that is not readily available in the code itself, containing only information that is relevant to reading and understanding the program.
+
+1. Docstrings - Docstrings or triple-quoted string literals will be used to provide descriptions of classes, functions(Methods) and constructors. These should be a brief description of what each method does. These can be a single line or a multi-line and should begin with a capital letter and end in a period. Examples can be seen below:
+
+```
+    """
+    Description of method here.
+    """
+    def method():
+        print("Hello there")
+```
+
+```
+    """
+    Bigger Description of
+    a method is placed here.
+    """
+    def method():
+        print("Hello there")
+```
+
+2. Single Line Comments - Single Line Comments will primarily be comments that are written over Python statements to clarify what they are doing. An example be seen below:
+
+```
+   # Program to print the user's name
+   name = input('Enter your name')
+   print(name)
+```
+
+3. Inline Comments - An Inline comment should be a concise comment on the same line as the code they describe and are useful when you are using any formula or any want to explain the code line in short. They should be separated by at least two spaces. An Example can be seen below:
+
+```
+   plt.plot(xtest, ytest, color='green', linewidth=1, label='Actual Price')        # plotting the initial datapoints
+```
+
+4. Block Comments - Blocks comments will be used to create a file header at the top of every new python file that is created and when it was last modified. An example of this can be seen below:
+
+```
+   # FileName:      main.py
+   # FileType:      Python File
+   # Created By:    Roberts, Kyle
+   # Created On:    01/02/2024 6:00:00 PM
+   # Last Modified: 01/02/2024 6:30:16 PM
+   # Description:   This file in the main python file
+```
+
 ### Documentation Standards
