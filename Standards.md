@@ -1,5 +1,9 @@
 ### Overview
 
+This piece of documentation outlines the rules and conventions that developers must follow when writing code or engaging in the software required for this project. These rules below define the characteristics necessary to maintain a uniform software solution and to facilitate collaboration among developers maintaining clean, readable, secure, and efficient practices.
+
+This document is split into 4 main components, these being the branch naming conventions, the Joel Test (used to implement good software practices), coding conventions and documentation standards that members of the team must follow.
+
 ### Branch Naming Conventions
 
 The GitHub development flow will be used so individuals can create a branch for issues they are working on. 
@@ -93,7 +97,9 @@ User interfaces are hard to assess when you're the one who has been staring at i
 
 ### Coding Conventions
 
-The coding conventions for this project will follow is the PEP 8 Conventions -This is documentation that provides guidelines and best practices on how to write Python code. This can be viewed here: [PEP 8 Documentation](https://peps.python.org/pep-0008/#introduction). However I will pull out the main features within this document.
+The coding conventions for this project will follow is the PEP 8 Conventions - This is documentation that provides guidelines and best practices on how to write Python code. This can be viewed here: [PEP 8 Documentation](https://peps.python.org/pep-0008/#introduction). However I will pull out the main features within this document.
+
+When coding standards are properly defined and implemented, developers, even those who have just joined the team, can easily find their way around the code base. Ideally, wanting our source code to look like a single developer has written, debugged, and maintained it.  
 
 #### Code Layout
 
@@ -202,6 +208,60 @@ Comments that contradict the code are worse than no comments. Always make a prio
    # Last Modified: 01/02/2024 6:30:16 PM
    # Description:   This file in the main python file
 ```
+#### Strings
+
+This application will follow the convention of using Double Quoted strings as opposed to single quoted strings. An example of this can be seen below:
+
+```
+print("The quick brown fox jumps over the lazy dog")
+```
+
+#### Whitespace in Expressions and Statements
+
+Immediately inside parentheses, brackets or braces:
+
+```
+spam(ham[1], {eggs: 2})
+```
+
+Between a trailing comma and a following close parenthesis:
+
+```
+foo = (0,)
+```
+
+Immediately before a comma, semicolon, or colon:
+
+```
+if x == 4: print(x, y); x, y = y, x
+```
+
+Immediately before the open parenthesis that starts the argument list of a function call:
+
+```
+spam(1)
+```
+
+Immediately before the open parenthesis that starts an indexing or slicing:
+
+```
+dct['key'] = lst[index]
+```
+
+More than one space around an assignment (or other) operator to align it with another:
+
+```
+x = 1
+y = 2
+long_variable = 3
+```
+
+Don’t use spaces around the = sign when used to indicate a keyword argument, or when used to indicate a default value for an unannotated function parameter:
+
+```
+def complex(real, imag=0.0):
+    return magic(r=real, i=imag)
+```
 
 #### Example Python File
 Overall what a python file could look like using the PEP8 conventions below:
@@ -254,5 +314,16 @@ def view_and_calculate_income(gross_wages, taxable_interest, dividends, ira_dedu
     print(income)
 
 ```
+
+#### Final Remarks to keep in mind
+
+
+Code Line Length: Limit the length of lines to help improve readability. PEP8 recommends no more then 79, however up to 120 is acceptable if needed.
+
+Function/Method Length: Try to keep functions/methods short and focused on a specific task. Long functions should be broken down into smaller, more manageable ones.
+
+Error Handling: Implement proper error handling and communicate errors clearly. The goal is to identify and properly respond to errors and exceptions. When there are clear guidelines for reporting, logging, and handling errors, your code becomes more reliable and, over time, more error-proof. 
+
+File Organization: Organize code into logical sections or modules. Follow a consistent file and directory structure.
 
 ### Documentation Standards
