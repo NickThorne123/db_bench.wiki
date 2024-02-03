@@ -240,6 +240,7 @@ def plot_a_line_graph():
     plt.plot(xplot, y, color='green', linewidth=1, label='Actual Price')        # plotting the initial datapoints
     plt.show()
 
+
 """ 
 Allows a user to view their income based off 
 the passed in parameters used to calculate it.
