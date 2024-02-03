@@ -210,7 +210,7 @@ Comments that contradict the code are worse than no comments. Always make a prio
 ```
 #### Strings
 
-This application will follow the convention of using Double Quoted strings as opposed to single quoted strings. An example of this can be seen below:
+This application will follow the convention of using double quoted strings as opposed to single quoted strings. An example of this can be seen below:
 
 ```
 print("The quick brown fox jumps over the lazy dog")
