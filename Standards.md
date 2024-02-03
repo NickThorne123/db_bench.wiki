@@ -99,10 +99,10 @@ The coding conventions for this project will follow is the PEP 8 Conventions -Th
 
 1. File Header - File headers will be at the top of every file and include the following information: 
    * FileName - Will be the name of the file
-   * FileType - Will be the type of file
-   * Created By - Who it was created by with the it being formatted as Surname, First Name
-   * Created On - The date and time it was created on in a dd/mm/yy hh:mm:ss AM/PM format
-   * Last Modified - The date and time it was last modified on in a dd/mm/yy hh:mm:ss AM/PM format
+   * FileType - Will be the type of file i.e. py (python), cs (c#), js (JavaScript)
+   * Created By - Who it was created by. Formatted as Surname, First Name
+   * Created On - The date and time it was created on in a dd/mm/yyyy hh:mm:ss AM/PM format
+   * Last Modified - The date and time it was last modified on in a dd/mm/yyyy hh:mm:ss AM/PM format
    * Description - Brief description on what the file does
 
    An example can be seen below:
@@ -122,6 +122,7 @@ The coding conventions for this project will follow is the PEP 8 Conventions -Th
    import os
    import warnings
 
+   import pandas as pd   
    from sklearn.decomposition import PCA
    from sklearn.preprocessing import StandardScaler, MinMaxScaler
    from sklearn.cluster import KMeans
@@ -130,22 +131,32 @@ The coding conventions for this project will follow is the PEP 8 Conventions -Th
    from local_package import local_function
 ```
 
+3. Indentation - Indentation refers to the spaces at the beginning of a code line. Where in other programming languages the indentation in code is for readability only, the indentation in Python is very important. Python uses indentation to indicate a blocks of code. Use 4 spaces per indentation level. There needs to be at least 2 blank spaces between methods, with the new method starting on the 3rd line.
 
-3. Indentation - 
+   Extra blank lines may be used (sparingly) to separate groups of related functions. Blank lines may be omitted between a bunch of related one-liners (e.g. a set of dummy implementations) and the use of blank lines in functions, needs to also be done sparingly, but should be there to indicate logical sections.
 
+   Finally, a line break needs to be done before a binary operator called Knuth's style an example of this can be seen below:
 
+```
+   # Easy to match operators with operands
+   income = (gross_wages
+             + taxable_interest
+             + (dividends - qualified_dividends)
+             - ira_deduction
+             - student_loan_interest)
+```
 
 #### Naming Conventions 
 
 | Type | Naming Convention | Examples |
 | :-- | :---------------: | :------: |
 | Functions | Use a lowercase word or words. Separate words by underscores to improve readability | function, my_function |
-| Variable |                   |          |
-| Class |                   |          |
-| Method |                   |          |
-|Constant |                   |          |
-| Module |                   |          |
-| Package |                   |          |
+| Variable | Use a lowercase single letter, word, or words. Separate words with underscores to improve readability. Needs to be a clear and concise explanation of what the variable does or stores | x, var, my_variable, clickhouse_dataset |
+| Class | Start each word with a capital letter. Do not separate words with underscores. This style is called camel case or pascal case | Model, MyClass |
+| Method | Use a lowercase word or words. Separate words with underscores to improve readability. Needs to be a clear and concise explanation of what the method does (don't worry about character length) | class_method, method, loads_postgres_database |
+|Constant | Use an uppercase single letter, word, or words. Separate words with underscores to improve readability | CONSTANT, MY_CONSTANT, MY_LONG_CONSTANT |
+| Module | Use a short, lowercase word or words. Separate words with underscores to improve readability. | module.py, my_module.py  |
+| Package | Use a short, lowercase word or words. Do not separate words with underscores | package, mypackage |
 #### Comments 
 
 Comments that contradict the code are worse than no comments. Always make a priority of keeping the comments up-to-date when the code changes. The first word should be capitalized, unless it is an identifier that begins with a lower case letter (never alter the case of identifiers!).A comment must be short and straightforward, and sensible adding value to your code. You should add comments to give code overviews and provide additional information that is not readily available in the code itself, containing only information that is relevant to reading and understanding the program.
@@ -193,7 +204,7 @@ Comments that contradict the code are worse than no comments. Always make a prio
 ```
 
 #### Example Python File
-Overall what a python file could look like this below:
+Overall what a python file could look like using the PEP8 conventions below:
 
 ```
 # FileName:      main.py
@@ -228,6 +239,19 @@ def plot_a_line_graph():
 
     plt.plot(xplot, y, color='green', linewidth=1, label='Actual Price')        # plotting the initial datapoints
     plt.show()
+
+""" 
+Allows a user to view their income based off 
+the passed in parameters used to calculate it.
+"""
+def view_and_calculate_income(gross_wages, taxable_interest, dividends, ira_deduction):
+    # Calculates income based on the below features
+    income = (gross_wages
+             + taxable_interest
+             + dividends
+             - ira_deduction)
+    print(income)
+
 ```
 
 ### Documentation Standards
