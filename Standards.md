@@ -114,12 +114,14 @@ When coding standards are properly defined and implemented, developers, even tho
    An example can be seen below:
 
 ```
+   # File Header --------------------------------------
    # FileName:      main.py
    # FileType:      Python File
    # Created By:    Roberts, Kyle
    # Created On:    01/02/2024 6:00:00 PM
    # Last Modified: 01/02/2024 6:30:16 PM
    # Description:   This is a file TODO
+   # End Header ---------------------------------------
 ```
 
 2. Imports - Imports will be put at the top of the file, putting a blank line between each group of imports. Imports should be grouped in the following order. Standard library imports, related third party imports, local application/library specific imports.An example of this can be seen below:
