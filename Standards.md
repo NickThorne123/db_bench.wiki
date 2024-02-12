@@ -329,3 +329,5 @@ Error Handling: Implement proper error handling and communicate errors clearly. 
 File Organization: Organize code into logical sections or modules. Follow a consistent file and directory structure.
 
 ### Documentation Standards
+
+The documentation standards are the guidelines and best practices for creating and maintaining clear, consistent, and useful documentation for this project. This includes how to organize and structure information, how to format and style content.
