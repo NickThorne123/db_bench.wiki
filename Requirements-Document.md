@@ -1,4 +1,4 @@
-#### System Requirements - Version 1.0
+#### System Requirements - Version 1.1
 
 # Abstract / Executive Summary
 
@@ -126,8 +126,59 @@ None at present.
 
 [3] TimescaleDB - https://www.timescale.com/
 
+[4] PostgreSQL - https://www.postgresql.org/
+
+[5] MongoDB - https://www.mongodb.com/docs/
+
+[6] Docker Compose - https://docs.docker.com/compose/
+
+[7] AWS - https://aws.amazon.com/
+
+[8] EC2 - https://aws.amazon.com/ec2/
+
+[9] Snowflake - https://www.snowflake.com/en/
+
+[10] Data Dog - https://www.datadoghq.com/
+
+[11] DigitalOcean - https://www.digitalocean.com/
+
+# Glossary
+
+Project Initiation Document: Summary of important information about the project, including its context, scope, milestones, objectives and requirements.
+
+Proof of Concept: Gathering evidence to gauge the feasibility of a project.
+
+ClickHouseDB: An open-source database which is often used for queries involving real-time and historical data.
+
+Postgres (PostgreSQL): An open-source relational database often used for data storage for web, mobile, geospatial and analytics applications.
+
+TimescaleDB: A database engine that uses Postgres for applications requiring time series, vector, events and analytics data.
+
+MongoDB: A document database often used for scaling throughout application development.
+
+Docker / Docker Compose: A tool used to run multi-container applications. Each container provides different back-end functionality for the application.
+
+DBMS (Database Management System): 
+
+AWS (Amazon Web Services): An infrastructure platform which provides on-demand cloud computing and APIs for deploying applications.
+
+EC2 (Amazon Elastic Compute Cloud): A compute platform used for deploying applications on the cloud.
+
+OLAP (Online Analytical Processing): A form of computing whereby the user can extract and analyse data from different perspectives.
+
+OLTP (Online Transaction Processing): A form of data processing whereby the user can execute many transactions at the same time. 
+
+Snowflake: Software as a service which can be used for data warehouses, lakes, sharing of data, data science and engineering, and data application management.
+
+Data Dog: Software as a service which can be used for monitoring of servers, databases, tools and services.
+
+DigitalOcean: Software and infrastructure as a service which can be used for deploying web applications.
+
+
 # Record of Changes
 
 29/01/2024 - Original requirements document written
 
 01/02/2024 - Content added to GitHub wiki
+
+02/02/2024 - Additional terms added to glossary and extra references
