@@ -331,3 +331,15 @@ File Organization: Organize code into logical sections or modules. Follow a cons
 ### Documentation Standards
 
 The documentation standards are the guidelines and best practices for creating and maintaining clear, consistent, and useful documentation for this project. This includes how to organize and structure information, how to format and style content.
+
+#### Styling Headers
+
+For main headers such as the examples in this document; Overall, Coding Standards and Documentation Standards. The heading size will be the 'h3' designation or in text ``` ### ```. For sub-headers these will be 'h4' or in text ```####```. Some examples in this document include; styling headers, comments and example python file.
+
+#### Styling Code
+
+#### Styling Bullet Points
+
+#### Adding Photos
+
+#### Adding in Links
