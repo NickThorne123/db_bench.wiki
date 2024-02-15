@@ -330,7 +330,7 @@ File Organization: Organize code into logical sections or modules. Follow a cons
 
 ### Documentation Standards
 
-The documentation standards are the guidelines and best practices for creating and maintaining clear, consistent, and useful documentation for this project. This includes how to organize and structure information, how to format and style content.
+The documentation standards are the guidelines and best practices for creating and maintaining clear, consistent, and useful documentation for this project. This includes how to organize and structure information, how to format and style content. Furthermore, this document should be used as an example of how to format documentation for this project.
 
 #### Styling Headers
 
@@ -338,8 +338,24 @@ For main headers such as the examples in this document; Overall, Coding Standard
 
 #### Styling Code
 
+To style code of different lines, a user needs too use 3 apostrophes ``` at the start and end of the code block. With the code being styled and formatted in the way it is present on an IDE with the correct indentations and spacing's. 
+
 #### Styling Bullet Points
+
+Bullet points can be styled in 1 of two ways, if the user intends to make a numbered list, like in the branch naming conventions. It should be as follows:
+
+1. Example 1
+2. Example 2
+
+If the user intended to use classic bullet points they need to use the * character in order to achieve this. An example of how this would look can be seen below:
+
+* Bullet Point 1
+* Bullet Point 2
 
 #### Adding Photos
 
+
+
 #### Adding in Links
+
+In an effort to make URL/URI links more readable for a developer, the link will be given link text, followed by the URL/URI. To do this a user would need to place the link text in square brackets ```[]``` proceeded by round brackets or parentheses ```()```. Combined they will look like this ```[]()```.
