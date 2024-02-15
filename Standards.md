@@ -352,10 +352,22 @@ If the user intended to use classic bullet points they need to use the * charact
 * Bullet Point 1
 * Bullet Point 2
 
-#### Adding Photos
-
-
-
 #### Adding in Links
 
 In an effort to make URL/URI links more readable for a developer, the link will be given link text, followed by the URL/URI. To do this a user would need to place the link text in square brackets ```[]``` proceeded by round brackets or parentheses ```()```. Combined they will look like this ```[]()```.
+
+If a developer opts to name the link in the square bracket, it will be displayed as blue hyperlink, which is underlined. As seen above, in an example linking to PEP8 documentation.
+
+#### Adding Photos
+
+To add a photo into markdown, it follows the same pattern as adding a link, with the only exception being an exclamation mark the brackets. An example looks like this ```![]()```. 
+
+A user can choose to add a name to the photo or leave it blank. But to add a photo I would suggest a user leaves a line spacing before and after the picture to allow it to be formatted correctly. As seen in the example below:
+
+![](https://github.com/NickThorne123/db_bench/assets/115091926/86b7f67d-d398-4276-a94a-2921466d7c8c)
+
+Because if not, then the formatting can looks off as seen below:
+
+Wrong Format
+![](https://github.com/NickThorne123/db_bench/assets/115091926/6390effe-006c-44cf-b968-3b27da4c0ce7)
+Messes up the format
