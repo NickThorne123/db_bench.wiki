@@ -17,6 +17,7 @@ The database source options that we are benchmarking are:
 * [Requirements Table](https://github.com/NickThorne123/db_bench/wiki/Requirements-Table)
 * [Standards](https://github.com/NickThorne123/db_bench/wiki/Standards)
 * [Downsampling](https://github.com/NickThorne123/db_bench/wiki/The-Largest-Triangle-Three-Buckets-(Downsampling))
+* [User Guide](https://github.com/NickThorne123/db_bench/wiki/User-Guide)
 * [Wireframes - GUI](https://github.com/NickThorne123/db_bench/wiki/Wire%E2%80%90frames-for-GUI)
 
 ### Team Roles
