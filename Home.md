@@ -2,7 +2,7 @@ Welcome to the Database Benchmarking Wiki
 
 This application is a streamlit web app which plots scalar values over time, with a start / end datetime picker and a database source picker. Created by students at Southampton Solent University for one of our modules, these students are: Josh Clarke, Daniel Agha, Iona Pitt, Kyle Roberts and Luke Wood
 
-The database source options that we are benchmarking are:
+The database source options that we are benchmarking:
 
 <img src="https://github.com/NickThorne123/db_bench/assets/115091926/270c115b-4c02-447d-bd67-85e7835bf4ce" height="48" width="48"/> ClickhouseDB
 
