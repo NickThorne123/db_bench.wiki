@@ -1,1 +1,28 @@
-Welcome to the db_bench wiki!
+Welcome to the Database Benchmarking Wiki
+
+This application is a streamlit web app which plots scalar values over time, with a start / end datetime picker and a database source picker. Created by students at Southampton Solent University for one of our modules, these students are: Josh Clarke, Daniel Agha, Iona Pitt, Kyle Roberts and Luke Wood
+
+### Contents
+
+
+### Team Roles
+| Name    | Role |
+| -------- | ------- |
+| Joshua Clark  |     |
+| Daniel Agha |      |
+| Iona Pitt    |     |
+| Kyle Roberts   |     |
+| Luke Wood  |     |
+
+The database source options that we are benchmarking are:
+
+<img src="https://github.com/NickThorne123/db_bench/assets/115091926/270c115b-4c02-447d-bd67-85e7835bf4ce" height="48" width="48"/> ClickhouseDB
+
+<img src="https://github.com/NickThorne123/db_bench/assets/115091926/33db5f35-d6a6-4662-a444-5fce43683525" height="48" width="48"> PostgreSQL
+
+<img src="https://github.com/NickThorne123/db_bench/assets/115091926/9a54690a-c6e3-42c2-babc-b9018218ee69" height="48" width="48"> TimescaleDB
+
+<img src="https://github.com/NickThorne123/db_bench/assets/115091926/3c63753c-88bc-4651-850d-07b7a59d6dc8" height="48" width="48"> ArcticDB
+
+
+
