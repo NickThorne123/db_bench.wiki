@@ -23,7 +23,7 @@ The database source options that we are benchmarking:
 ### Team Roles
 | Name    | Role |
 | -------- | ------- |
-| Joshua Clark  |     |
+| Joshua Clarke  |     |
 | Daniel Agha |      |
 | Iona Pitt    |     |
 | Kyle Roberts   |     |
