@@ -24,9 +24,9 @@ The database source options that we are benchmarking:
 | Name    | Role |
 | -------- | ------- |
 | Joshua Clarke  | Project Manager, Scrum Master, Developer |
-| Daniel Agha |      |
-| Iona Pitt    | Product Owner    |
-| Kyle Roberts   |     |
+| Daniel Agha | Developer     |
+| Iona Pitt    | Product Owner, Developer    |
+| Kyle Roberts   | Developer    |
 | Luke Wood  |     |
 
 
