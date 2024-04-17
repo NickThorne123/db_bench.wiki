@@ -27,7 +27,7 @@ The database source options that we are benchmarking:
 | Daniel Agha | Developer, Tester     |
 | Iona Pitt    | Product Owner, Backend Developer    |
 | Kyle Roberts   | UI Developer, Documentation    |
-| Luke Wood  |  Client Relations, Documentation   |
+| Luke Wood  |  Customer Relations, Documentation   |
 
 ### Technologies Used in the Project
 
