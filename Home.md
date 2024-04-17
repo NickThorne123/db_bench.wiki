@@ -31,8 +31,8 @@ The database source options that we are benchmarking:
 
 ### Technologies Used in the Project
 
-* IDE - Visual Studio Code
-* Programming Language - Python
+* Integrated Development Environment (IDE) - Visual Studio Code
+* Programming Language(s) - Python
 * Database Sources - ClickhouseDB, PostgreSQL, TimescaleDB, ArcticDB
 * Testing Solutions - 
 * Collaboration Technologies - Technologies that were utilised were Microsoft Teams for voice and text communication with the team, the team also utilised GitHub for code collaboration work, visualising project and workflows and finally for wiki documentation of our application.
