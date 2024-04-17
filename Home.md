@@ -29,6 +29,8 @@ The database source options that we are benchmarking:
 | Kyle Roberts   | Developer    |
 | Luke Wood  |     |
 
+### Technologies Used in the Project
+
 
 
 
