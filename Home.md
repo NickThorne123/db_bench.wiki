@@ -1,6 +1,6 @@
 Welcome to the Database Benchmarking Wiki
 
-This application is a streamlit web app which plots scalar values over time, with a start / end datetime picker and a database source picker. Created by students at Southampton Solent University for one of our modules, these students are: Josh Clarke, Daniel Agha, Iona Pitt, Kyle Roberts and Luke Wood
+This application is a streamlit web app which plots scalar values over time, with a start / end datetime picker and a database source picker. Created by students at Southampton Solent University for one of our modules, these students are: Josh Clarke, Danny Agha, Iona Pitt, Kyle Roberts and Luke Wood
 
 The database source options that we are benchmarking:
 
