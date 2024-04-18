@@ -34,7 +34,7 @@ The database source options that we are benchmarking:
 * Integrated Development Environment (IDE) - Visual Studio Code
 * Programming Language(s) - Python
 * Database Sources - ClickhouseDB, PostgreSQL, TimescaleDB, ArcticDB
-* Testing Solutions - GitHub Actions for Automation Testing, Streamlit App Testing for unit and UI testing.
+* Testing Solutions - GitHub Actions for Automation Testing, Streamlit App Testing for Unit and UI testing.
 * Collaboration Technologies - Technologies that were utilised were Microsoft Teams for voice and text communication with the team, the team also utilised GitHub for code collaboration work, visualising project and workflows and finally for wiki documentation of our application.
 * UI - Inbuilt python library Streamlit
 
