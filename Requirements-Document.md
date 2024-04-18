@@ -18,7 +18,7 @@ This document is a detailed list of requirements agreed upon by the stakeholders
 
 ### 1.2 Scope of the software
 
-The system will be a Dashboard web application hosted on Docker containers, featuring a line plot depicting comparison data from ClickHouseDB. Our group will design, develop, test and deploy the software according to the requested requirements supplied by the project sponsor, Rockstone Data.
+The system will be a Dashboard web application hosted on Docker containers, featuring a line plot depicting comparison data from ClickHouseDB. Our group will design, develop, test and deploy the software according to the requested requirements supplied by the project sponsor, Nick Thorne of Rockstone Data.
 
 The work will be divided into three sprints, between 22nd January and 17th May 2024, with the first sprint over three weeks, the second over four, and the third over eight.  The requirements and project plan will be drafted in the first sprint, including role and task allocation.
 
