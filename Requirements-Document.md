@@ -39,13 +39,11 @@ The application will be written using Python within a virtual environment. It wi
 
 The application will provide and receive data from ClickHouseDB and Postgres. The two databases shall be hosted by separate Docker containers. 
 
-### 2.4 General Constraints
+### 2.4 General Requirements
 
 The Project Initiation Document must be produced and submitted by Friday 10th May 2024.
 
-The software artefact must be completed and submitted by Friday 17th May 2024.
-
-While not a heavy constraint, we were recommended not to use PyCharm for development as it may be harder to debug any potential issues.
+The Software Artefact must be completed and submitted by Friday 17th May 2024.
 
 # 3 Specific Requirements
 
