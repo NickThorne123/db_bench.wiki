@@ -22,7 +22,8 @@ The system will be a Dashboard web application hosted on Docker containers, feat
 
 The work will be divided into three sprints, between 22nd January and 17th May 2024, with the first sprint over three weeks, the second over four, and the third over eight.  The requirements and project plan will be drafted in the first sprint, including role and task allocation.
 
-In the second sprint, the team shall provide a working Proof of Concept, application design documentation, a test plan, and a supporting presentation to the project sponsor and course tutor. Lastly, in the third sprint, the team will conclude development and provide an Minimum Viable Product(MVP) to the project sponsor. They will have a stand-up meeting once a week where the team will discuss project progress and any blockers.
+In the second sprint, the team shall provide a working Proof of Concept, application design documentation, a test plan, and a supporting presentation to the project sponsor and course tutor. Lastly, in the third sprint, the team will conclude development and provide an Minimum Viable Product(MVP) to the project sponsor. The team plans on having a stand up meeting once a week where the team will discuss project progress and any blockers that could interfere with the team or projects work.
+
 
 # 2 General Description
 
